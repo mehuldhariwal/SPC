@@ -2,59 +2,36 @@
 
 int main()
 {
-    int a = 10, b = 3;
+    // Basic data types
+    int a = 10;
+    float b = 5.5;
+    char c = 'A';
+    double d = 25.6789;
 
-    // ----- Arithmetic operators -----
-    printf("===== Arithmetic Operators (a=%d, b=%d) =====\n", a, b);
-    printf("a + b = %d\n", a + b);
-    printf("a - b = %d\n", a - b);
-    printf("a * b = %d\n", a * b);
-    printf("a / b = %d\n", a / b);        // integer division
-    printf("a %% b = %d\n", a % b);        // remainder
+    // Type modifiers
+    short int x = 20;
+    long int y = 100000L;
+    unsigned int z = 50;
 
-    // ----- Relational operators (result is 1 for true, 0 for false) -----
-    printf("\n===== Relational Operators =====\n");
-    printf("a == b : %d\n", a == b);
-    printf("a != b : %d\n", a != b);
-    printf("a > b  : %d\n", a > b);
-    printf("a < b  : %d\n", a < b);
-    printf("a >= b : %d\n", a >= b);
-    printf("a <= b : %d\n", a <= b);
+    // Display values and sizes
+    printf("Basic Data Types:\n");
+    printf("Integer: %d, Size: %zu bytes\n", a, sizeof(a));
+    printf("Float: %.2f, Size: %zu bytes\n", b, sizeof(b));
+    printf("Character: %c, Size: %zu bytes\n", c, sizeof(c));
+    printf("Double: %.4lf, Size: %zu bytes\n", d, sizeof(d));
 
-    // ----- Logical operators -----
-    printf("\n===== Logical Operators =====\n");
-    printf("(a > 5) && (b > 5) : %d\n", (a > 5) && (b > 5));
-    printf("(a > 5) || (b > 5) : %d\n", (a > 5) || (b > 5));
-    printf("!(a > 5)           : %d\n", !(a > 5));
+    printf("\nType Modifiers:\n");
+    printf("Short Integer: %hd, Size: %zu bytes\n", x, sizeof(x));
+    printf("Long Integer: %ld, Size: %zu bytes\n", y, sizeof(y));
+    printf("Unsigned Integer: %u, Size: %zu bytes\n", z, sizeof(z));
 
-    // ----- Assignment operators -----
-    printf("\n===== Assignment Operators =====\n");
-    int x = 10;
-    printf("x = %d\n", x);
-    x += 5;  printf("x += 5  -> %d\n", x);
-    x -= 3;  printf("x -= 3  -> %d\n", x);
-    x *= 2;  printf("x *= 2  -> %d\n", x);
-    x /= 4;  printf("x /= 4  -> %d\n", x);
-    x %= 4;  printf("x %%= 4  -> %d\n", x);
-
-    // ----- Increment / Decrement operators -----
-    printf("\n===== Increment / Decrement =====\n");
-    int n = 5;
-    printf("n = %d\n", n);
-    printf("n++ (post-increment) : %d\n", n++);   // uses 5, then n becomes 6
-    printf("n after n++          : %d\n", n);
-    printf("++n (pre-increment)  : %d\n", ++n);   // n becomes 7, then uses 7
-    printf("n-- (post-decrement) : %d\n", n--);   // uses 7, then n becomes 6
-    printf("--n (pre-decrement)  : %d\n", --n);   // n becomes 5, then uses 5
-
-    // ----- Bitwise operators -----
-    printf("\n===== Bitwise Operators (a=%d, b=%d) =====\n", a, b);
-    printf("a & b  = %d\n", a & b);     // AND
-    printf("a | b  = %d\n", a | b);     // OR
-    printf("a ^ b  = %d\n", a ^ b);     // XOR
-    printf("~a     = %d\n", ~a);        // NOT
-    printf("a << 1 = %d\n", a << 1);    // left shift
-    printf("a >> 1 = %d\n", a >> 1);    // right shift
+    // Arithmetic operations
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + 5);
+    printf("Subtraction = %d\n", a - 5);
+    printf("Multiplication = %d\n", a * 5);
+    printf("Division = %d\n", a / 5);
+    printf("Modulus = %d\n", a % 3);
 
     return 0;
 }
