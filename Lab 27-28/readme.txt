@@ -1,7 +1,5 @@
 # Fibonacci Series
 
-**File:** `04_fibonacci_series.c`
-
 ## Problem
 Implement a program to generate the Fibonacci series.
 
