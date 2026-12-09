@@ -1,12 +1,13 @@
 ## Problem
-Create a program using a while loop to print the sum of first n natural numbers.
+Create a program to check whether a number is an Armstrong number using a for loop.
 
 ## How it works
-1. Read n from the user.
-2. Start with `i = 1` and `sum = 0`.
-3. While `i <= n`, add `i` to `sum` and increase `i` by 1.
-4. When the loop ends, print `sum`.
+An Armstrong number equals the sum of its digits, each raised to the power of the number of digits. Example: 153 = 1^3 + 5^3 + 3^3.
+1. First `for` loop counts the digits.
+2. Second `for` loop extracts each digit with `% 10`, raises it to the power of the digit count (using an inner `for` loop), and adds it to `sum`.
+3. If `sum == num`, it is an Armstrong number.
 
 ## Concepts used
-- `while` loop
-- Variables, `scanf`, `printf`
+- Nested `for` loops
+- `%` (remainder) and `/` (integer division) to split digits
+- `if-else`
